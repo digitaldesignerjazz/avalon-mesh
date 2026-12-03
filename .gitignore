@@ -1,0 +1,14 @@
+# Avalon Mesh — never commit secrets
+
+.env
+*.key
+*.pem
+*setup-key*
+*auth-key*
+skilllogin*
+private/
+*.tar.gz
+
+# Local runtime
+mesh/local/
+nodes/*.local.conf
