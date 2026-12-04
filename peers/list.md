@@ -58,3 +58,7 @@ All peers confirmed presence during Avalon Protocol Round 1.
 
 ---
 *Imported into avalon-mesh 2026-12-03*
+
+## Adressen (Stand 2026-12-04)
+
+Keine Adresse und kein Public Key der 47 Roster-Peers ist aus echten Quellen belegbar (Repo enthält nur Namen; Tailnet `nexus` kennt nur `indigo-node-pc` online sowie offline `hannover` und `onyx-hannover`). Es wurden keine Adressen ergänzt. Status der Adresszuordnung: **offen**.

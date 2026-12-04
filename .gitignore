@@ -12,3 +12,9 @@ private/
 # Local runtime
 mesh/local/
 nodes/*.local.conf
+
+*.pid
+*.bak-20261204-elysium
+
+# Live Yggdrasil configs with PrivateKey live outside this repo
+# (/workspace/avalon-nodes/<name>/yggdrasil.conf). Never commit those.
