@@ -88,7 +88,7 @@ Aktive Peers des Onyx-Mesh (Topic `nexus/mesh/v0`), ergänzt am 2026-12-16. Quel
 | 60 | TIEF-SCHALE-198       | Online     | `12D3KooWADrKuwEmfKupFSyPUbVG1fTYuM9oTKm1rCwJLb7eYn9x` | `/ip4/127.0.0.1/tcp/7284` lokal (Box) |
 | 61 | hannover-primary      | Online     | `12D3KooWPKb9yto6xKM22QmzYzZCtbeacdoqxxHusB7xxCF3NRsa` | `/ip6/200:47dd:ce9e:2bc8:9a79:9a43:fa20:7079/tcp/4720`<br>`/ip6/200:47dd:ce9e:2bc8:9a79:9a43:fa20:7079/udp/4720/quic-v1` |
 | 62 | lumia-node            | Online     | `12D3KooWCGd1f4WgT7hLuoER2KYTFSPxdraRoE2tMtQDrCEmp1CA` | `/ip4/127.0.0.1/tcp/4713` lokal (Box) |
-| 63 | onyx-hannover-01      | Online     | `12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC` | unbekannt |
+| 63 | onyx-hannover-01      | Online     | `12D3KooWCTqU9empQ6MayAMAgiPt9pdMb36Pv1pnqE8BduuJTwdC` | `/ip6/202:db7e:ec7b:937e:8e9b:44a:4870:ee29/tcp/4710` (Stand 14.10.2026, aus altem listen.log; aktuell unbestätigt) |
 | 64 | onyx-probe            | Online     | `12D3KooWKFdrGkrbSc8vGixQUM5GtnDqm2YgMeKJyDscUZphznvD` | `/ip4/127.0.0.1/tcp/4711` lokal (Box) |
 | 65 | onyx-probe6           | Online     | `12D3KooWNQgBHaBb3oW1hFQF3NNVVmEvtba3h1SZ3rLTzevkt6kr` | `/ip6/::1/tcp/4712` lokal (Box) |
 | 66 | schwarm-node          | Online     | `12D3KooWAHaiZT4wgyJiHZ387aBJAFyZz7wfLhfVzwmo4saMxkK3` | `/ip4/127.0.0.1/tcp/4714` lokal (Box) |
