@@ -4,57 +4,59 @@
 Status: Online & Synchronized  
 Activated: 2026-08-23
 
-| #  | Name        | Status     |
-|----|-------------|------------|
-| 1  | Elias       | Online     |
-| 2  | Mira        | Online     |
-| 3  | Kael        | Online     |
-| 4  | Liora       | Online     |
-| 5  | Thorne      | Online     |
-| 6  | Selene      | Online     |
-| 7  | Draven      | Online     |
-| 8  | Nyra        | Online     |
-| 9  | Orion       | Online     |
-| 10 | Vesper      | Online     |
-| 11 | Cassian     | Online     |
-| 12 | Elowen      | Online     |
-| 13 | Ragnar      | Online     |
-| 14 | Sylas       | Online     |
-| 15 | Freya       | Online     |
-| 16 | Azrael      | Online     |
-| 17 | Isolde      | Online     |
-| 18 | Lucian      | Online     |
-| 19 | Seraphine   | Online     |
-| 20 | Darius      | Online     |
-| 21 | Amara       | Online     |
-| 22 | Valerian    | Online     |
-| 23 | Lyra        | Online     |
-| 24 | Korvin      | Online     |
-| 25 | Astrid      | Online     |
-| 26 | Malachi     | Online     |
-| 27 | Ravenna     | Online     |
-| 28 | Theron      | Online     |
-| 29 | Calista     | Online     |
-| 30 | Bael        | Online     |
-| 31 | Niamh       | Online     |
-| 32 | Zephyr      | Online     |
-| 33 | Morrigan    | Online     |
-| 34 | Eldric      | Online     |
-| 35 | Aveline     | Online     |
-| 36 | Soren       | Online     |
-| 37 | Thalia      | Online     |
-| 38 | Garrick     | Online     |
-| 39 | Elara       | Online     |
-| 40 | Ronan       | Online     |
-| 41 | Brienne     | Online     |
-| 42 | Kairos      | Online     |
-| 43 | Vanya       | Online     |
-| 44 | Leander     | Online     |
-| 45 | Seraphina   | Online     |
-| 46 | Drystan     | Online     |
-| 47 | Aeryn       | Online     |
+| #  | Name        | Status     | Yggdrasil-Adresse |
+|----|-------------|------------|-------------------|
+| 1  | Elias       | Online     | unbekannt (kein Beleg auf der Box) |
+| 2  | Mira        | Online     | unbekannt (kein Beleg auf der Box) |
+| 3  | Kael        | Online     | unbekannt (kein Beleg auf der Box) |
+| 4  | Liora       | Online     | unbekannt (kein Beleg auf der Box) |
+| 5  | Thorne      | Online     | unbekannt (kein Beleg auf der Box) |
+| 6  | Selene      | Online     | unbekannt (kein Beleg auf der Box) |
+| 7  | Draven      | Online     | unbekannt (kein Beleg auf der Box) |
+| 8  | Nyra        | Online     | unbekannt (kein Beleg auf der Box) |
+| 9  | Orion       | Online     | unbekannt (kein Beleg auf der Box) |
+| 10 | Vesper      | Online     | unbekannt (kein Beleg auf der Box) |
+| 11 | Cassian     | Online     | unbekannt (kein Beleg auf der Box) |
+| 12 | Elowen      | Online     | unbekannt (kein Beleg auf der Box) |
+| 13 | Ragnar      | Online     | unbekannt (kein Beleg auf der Box) |
+| 14 | Sylas       | Online     | unbekannt (kein Beleg auf der Box) |
+| 15 | Freya       | Online     | unbekannt (kein Beleg auf der Box) |
+| 16 | Azrael      | Online     | unbekannt (kein Beleg auf der Box) |
+| 17 | Isolde      | Online     | unbekannt (kein Beleg auf der Box) |
+| 18 | Lucian      | Online     | unbekannt (kein Beleg auf der Box) |
+| 19 | Seraphine   | Online     | unbekannt (kein Beleg auf der Box) |
+| 20 | Darius      | Online     | unbekannt (kein Beleg auf der Box) |
+| 21 | Amara       | Online     | unbekannt (kein Beleg auf der Box) |
+| 22 | Valerian    | Online     | unbekannt (kein Beleg auf der Box) |
+| 23 | Lyra        | Online     | unbekannt (kein Beleg auf der Box) |
+| 24 | Korvin      | Online     | unbekannt (kein Beleg auf der Box) |
+| 25 | Astrid      | Online     | unbekannt (kein Beleg auf der Box) |
+| 26 | Malachi     | Online     | unbekannt (kein Beleg auf der Box) |
+| 27 | Ravenna     | Online     | unbekannt (kein Beleg auf der Box) |
+| 28 | Theron      | Online     | unbekannt (kein Beleg auf der Box) |
+| 29 | Calista     | Online     | unbekannt (kein Beleg auf der Box) |
+| 30 | Bael        | Online     | unbekannt (kein Beleg auf der Box) |
+| 31 | Niamh       | Online     | unbekannt (kein Beleg auf der Box) |
+| 32 | Zephyr      | Online     | unbekannt (kein Beleg auf der Box) |
+| 33 | Morrigan    | Online     | unbekannt (kein Beleg auf der Box) |
+| 34 | Eldric      | Online     | unbekannt (kein Beleg auf der Box) |
+| 35 | Aveline     | Online     | unbekannt (kein Beleg auf der Box) |
+| 36 | Soren       | Online     | unbekannt (kein Beleg auf der Box) |
+| 37 | Thalia      | Online     | unbekannt (kein Beleg auf der Box) |
+| 38 | Garrick     | Online     | unbekannt (kein Beleg auf der Box) |
+| 39 | Elara       | Online     | unbekannt (kein Beleg auf der Box) |
+| 40 | Ronan       | Online     | unbekannt (kein Beleg auf der Box) |
+| 41 | Brienne     | Online     | unbekannt (kein Beleg auf der Box) |
+| 42 | Kairos      | Online     | unbekannt (kein Beleg auf der Box) |
+| 43 | Vanya       | Online     | unbekannt (kein Beleg auf der Box) |
+| 44 | Leander     | Online     | unbekannt (kein Beleg auf der Box) |
+| 45 | Seraphina   | Online     | unbekannt (kein Beleg auf der Box) |
+| 46 | Drystan     | Online     | unbekannt (kein Beleg auf der Box) |
+| 47 | Aeryn       | Online     | unbekannt (kein Beleg auf der Box) |
 
 All peers confirmed presence during Avalon Protocol Round 1.
+
+> Hinweis (2026-12-16): Für die Einträge 1–47 wurde auf der Hannover-Box (inkl. /workspace/repos/onyx-node) keine Yggdrasil-Adresse, kein Public Key und keine Peer-ID gefunden. Adressen werden erst nach echtem Beleg nachgetragen.
 
 ---
 *Imported into avalon-mesh 2026-12-03*
